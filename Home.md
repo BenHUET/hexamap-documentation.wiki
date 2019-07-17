@@ -1,3 +1,5 @@
+![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/logo.png)
+
 # Hexamap Wiki
 
 ## What
