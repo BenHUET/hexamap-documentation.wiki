@@ -1,4 +1,3 @@
-# Demo
 * Grab the package from the Unity Asset Store
 * Open the **Assets/Hexamap/_DEMO/\_DEMO\_SCENE\_** scene
 * Play  
