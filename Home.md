@@ -7,4 +7,4 @@ Overview video : https://www.youtube.com/watch?v=FdU40Vt69Zw
 
 ## Where
 The package is available on the Unity Asset Store.  
-_TODO: Add link when the package is published._
+_TODO: Add link when the package is published.
