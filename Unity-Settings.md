@@ -1,4 +1,3 @@
-# Unity Settings
 ![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/settings.PNG)
 * A : Display section
 * B : Biomes settings
