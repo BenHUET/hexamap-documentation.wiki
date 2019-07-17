@@ -2,6 +2,7 @@
 
 ## What
 Hexamap is an asset for Unity. It is providing **fast, extensible, procedural** world generation for **hexagonal-tile-based** projects.  
+  
 Trailer video : https://www.youtube.com/watch?v=whXKXgCyMxo  
 Overview video : https://www.youtube.com/watch?v=FdU40Vt69Zw  
 
