@@ -2,7 +2,6 @@ Some templates are provided with the asset to quickly start working with it. Thi
 
 # LandformTemplateConnection
 ![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/template_connections.png)
-
 * Examples included : roads, rivers
 * This template tries to connect landforms of the same type in a biome together by using the A* pathfinding algorithm
 * This template can quickly blow generation times, see the "travelling salesman problem" on google
@@ -15,14 +14,17 @@ Some templates are provided with the asset to quickly start working with it. Thi
 
 # LandformTemplateNoisePerlin
 ![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/template_perlin.png)
-
 * Examples included : mountains, forests
 * Based on LandformTemplateNoise
 * Use Perlin noise to draw landforms
 
 # LandformTemplateNoiseCubic
 ![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/template_cubic.png)
-
 * Example included : lakes
 * Based on LandformTemplateNoise
 * Use cubic noise to draw landforms
+
+# LandformTemplateSpreadPoints
+![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/template_spreadpoints.png)
+* Example included : cities
+* Ensures every picked tile are evenly distributed
