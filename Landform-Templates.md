@@ -28,3 +28,8 @@ Some templates are provided with the asset to quickly start working with it. Thi
 ![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/template_spreadpoints.png)
 * Example included : cities
 * Ensures every picked tile are evenly distributed
+
+# LandformTemplateRandomPoints
+![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/template_random.png)
+* Example included : none
+* Totally random
