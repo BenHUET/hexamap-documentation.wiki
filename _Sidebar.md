@@ -1,2 +1,4 @@
-# [Home](https://github.com/BenHUET/hexamap-documentation/wiki)  
-How yo
+# [Home](https://github.com/BenHUET/hexamap-documentation/wiki)
+# Basics
+## [Demo](https://github.com/BenHUET/hexamap-documentation/wiki/Demo)
+# Extend
