@@ -34,9 +34,13 @@ At the core level there is actually 4 types of landforms, they define how the la
 * Distribution : landform will take X percent of space allocated to the biome
 * Quantity : there will be X tile of this landform
 * Adaptable : this landform can take whichever space it needs
-* Filler : this landform will fill every space available
+* Filler : this landform will fill every space available  
+
+You should not work directly with these classes unless you are creating your own templates. Please see the section about this topic below.
 
 ### Unity integration
+
+#### Settings
 ![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/settings.PNG)
 * A : Display section
 * B : Biomes settings
