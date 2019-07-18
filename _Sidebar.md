@@ -3,6 +3,6 @@
     * [Demo](https://github.com/BenHUET/hexamap-documentation/wiki/Demo)
     * [Model](https://github.com/BenHUET/hexamap-documentation/wiki/Model)
     * [Unity Settings](https://github.com/BenHUET/hexamap-documentation/wiki/Unity-Settings)
-    * [Landform Templates](https://github.com/BenHUET/hexamap-documentation/wiki/Landform-Templates)
 * Extend
+    * [Landform Templates](https://github.com/BenHUET/hexamap-documentation/wiki/Landform-Templates)
     * [Create a landform](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-new-landform)
