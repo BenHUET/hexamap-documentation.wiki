@@ -1,3 +1,6 @@
+# Simple template
+`LandformTemplateRandomPoints, LandformTemplateSpreadPoints`  
+
 Let's create a new landform called "Rocks" for this example which depends on Mountains (meaning, it's not possible to have rocks without mountains). Our new landform will be based on the `LandformTemplateRandomPoints `(derived of `LandformQuantity`).  
 
 Create a new C# Script wherever you want inside your project called `LandformRocks` and open it for edition.  
@@ -25,4 +28,37 @@ That's it ! Go back to the settings of the map and you will be able to select yo
 
 ![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/create_landform_rocks.png)  
 
-This is, of course, a basic example of how to start making your own landforms with Hexamap. Creating landforms from template should always be this simple. For the other templates, please refer to the corresponding provided example in the source code.
+This is, of course, a basic example of how to start making your own landforms with Hexamap. Creating landforms from template should always be this simple.
+
+# Generic templates
+`LandformTemplateConnection, LandformTemplateNoiseCubic, LandformTemplateNoisePerlin`  
+
+When working with these templates you will notice they are actually generic classes. The procedure is the same as above for simple templates, we are going to address the specific part of each one.
+
+## LandformTemplateConnection
+The <T> of the base class is the type of the landform you want to connect.  
+
+```csharp
+public class LandformRiver : LandformTemplateConnection<LandformLake>
+```  
+For example, for the river landform, we connect lakes together.
+
+## LandformTemplateNoiseCubic, LandformTemplateNoisePerlin
+The <T> of the base class is the type of your landform.  
+
+```csharp
+    [LandformName("Mountains")]
+    public class LandformMountains : LandformTemplateNoisePerlin<LandformMountains>
+    {
+        public LandformMountains(Biome biome, IEnumerable<Coords> allocatedCoords, int maxSize) 
+            : base(biome, allocatedCoords, maxSize)
+        {
+            MinSize = (int)(biome.Size * 0.0015);
+            NoiseFrequency = 0.12f;
+        }
+    }
+```  
+
+Notice you can also specify 2 options : 
+* `MinSize` : the minimum size of the landform, if the landform generated is smaller, it will be discarded
+* `NoiseFrequency` : the frequency of the noise
