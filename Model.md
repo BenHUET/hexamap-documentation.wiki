@@ -15,4 +15,15 @@ At the core level there is actually 4 types of landforms, they define how the la
 * Adaptable : this landform can take whatever space it needs
 * Filler : this landform will fill all space available  
 
-You should not work directly with these classes unless you are creating your own templates.
+You should not work directly with these classes unless you are creating your own templates.  
+
+# Metalandforms
+A `MetaLandform` is a cluster of landforms and are accessible at the Map or Landform level. 
+* `Map` : `public IReadOnlyList<MetaLandform> MetaLandforms [...]`
+* `Landform` : `public MetaLandform MetaLandform [...]`
+
+Since landform are generated at the biome level, this entity make it easy to work with landforms in your project without considering biomes.  
+
+![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/metalandforms.png)  
+
+The grouping of landforms in metalandforms is done internally/automatically by the asset.
