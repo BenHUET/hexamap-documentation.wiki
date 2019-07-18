@@ -36,7 +36,7 @@ This is, of course, a basic example of how to start making your own landforms wi
 When working with these templates you will notice they are actually generic classes. The procedure is the same as above for simple templates, we are going to address the specific part of each one.
 
 ## LandformTemplateConnection
-The <T> of the base class is the type of the landform you want to connect.  
+The `<T>` of the base class is the type of the landform you want to connect.  
 
 ```csharp
 public class LandformRiver : LandformTemplateConnection<LandformLake>
@@ -44,7 +44,7 @@ public class LandformRiver : LandformTemplateConnection<LandformLake>
 For example, for the river landform, we connect lakes together.
 
 ## LandformTemplateNoiseCubic, LandformTemplateNoisePerlin
-The <T> of the base class is the type of your landform.  
+The `<T>` of the base class is the type of your landform.  
 
 ```csharp
     [LandformName("Mountains")]
