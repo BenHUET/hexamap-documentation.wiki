@@ -18,7 +18,7 @@ At the core level there is actually 4 types of landforms, they define how the la
 You should not work directly with these classes unless you are creating your own templates.  
 
 # Metalandforms
-A `MetaLandform` is a cluster of landforms and are accessible at the Map or Landform level. 
+A `MetaLandform` is a cluster of landforms and is accessible at the Map or Landform level. 
 * `Map` : `public IReadOnlyList<MetaLandform> MetaLandforms [...]`
 * `Landform` : `public MetaLandform MetaLandform [...]`
 
