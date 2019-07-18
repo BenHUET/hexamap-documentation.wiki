@@ -22,4 +22,7 @@ public class LandformRocks : LandformTemplateRandomPoints
 ```  
   
 That's it ! Go back to the settings of the map and you will be able to select your new landform.  
-![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/create_landform_rocks.png)
+
+![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/create_landform_rocks.png)  
+
+This is, of course, a basic example of how to start making your own landforms with Hexamap. Creating landforms from template should always be this simple. For the other templates, please refer to the corresponding provided example in the source code.
