@@ -1,4 +1,4 @@
-# Simple template
+# Simple templates
 `LandformTemplateRandomPoints, LandformTemplateSpreadPoints`  
 
 Let's create a new landform called "Rocks" for this example which depends on Mountains (meaning, it's not possible to have rocks without mountains). Our new landform will be based on the `LandformTemplateRandomPoints `(derived of `LandformQuantity`).  
