@@ -1,4 +1,4 @@
-# Overview (Assets/Hexamap/Core/)
+# Overview
 * Top level object : **Map**
 * A **Map** has many **Biome**
 * A **Biome** has many **Landform**
