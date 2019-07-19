@@ -41,24 +41,32 @@ When working with these templates you will notice they are actually generic clas
 The `<T>` of the base class is the type of the landform you want to connect.  
 
 ```csharp
+[LandformName("Rivers")]
+[LandformDependency(typeof(LandformLake))]
 public class LandformRiver : LandformTemplateConnection<LandformLake>
+{
+    public LandformRiver(Biome biome, IEnumerable<Coords> allocatedCoords) : base(biome, allocatedCoords)
+    {
+        RandomFunction = () => Map.RandomObject.Next(0, 100);
+    }
+}
 ```  
-For example, for the river landform, we connect lakes together.
+For example, for the river landform, we connect lakes together. When using this template this is also possible to define a `RandomFunction`, it will be used by the A* algorithm when calculating the weight of each node on the path. Adding a random factor to weights provides more naturally looking path but less optimal.
 
 ## LandformTemplateNoiseCubic, LandformTemplateNoisePerlin
 The `<T>` of the base class is the type of your landform.  
 
 ```csharp
-    [LandformName("Mountains")]
-    public class LandformMountains : LandformTemplateNoisePerlin<LandformMountains>
+[LandformName("Mountains")]
+public class LandformMountains : LandformTemplateNoisePerlin<LandformMountains>
+{
+    public LandformMountains(Biome biome, IEnumerable<Coords> allocatedCoords, int maxSize) 
+        : base(biome, allocatedCoords, maxSize)
     {
-        public LandformMountains(Biome biome, IEnumerable<Coords> allocatedCoords, int maxSize) 
-            : base(biome, allocatedCoords, maxSize)
-        {
-            MinSize = (int)(biome.Size * 0.0015);
-            NoiseFrequency = 0.12f;
-        }
+        MinSize = (int)(biome.Size * 0.0015);
+        NoiseFrequency = 0.12f;
     }
+}
 ```  
 
 Notice you can also specify 2 options : 
