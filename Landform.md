@@ -12,4 +12,7 @@ You should not work directly with these classes unless you are creating your own
 
 # Properties
 
+* `Map Map` : the map which contains the landform
+* `Biome Biome` : the biome which contains the landform
 * `IReadOnlyList<Landform> AdjacentLandforms` : list of landforms adjacent to this landform
+* `MetaLandform MetaLandform` : the metalandform which contains the landform
