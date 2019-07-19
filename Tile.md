@@ -19,4 +19,6 @@ The `Neighbours` property is a `IReadOnlyDictionary<CompassPoint, Tile>`. It ass
 
 ![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/tile-neighbours.png)  
 
-The image above shows the `Neighbours` of the orange tile. To access the north neighbour of a tile for example, use `tile.Neighbours[CompassPoint.N]`.
+The image above shows the `Neighbours` of the orange tile. To access the north neighbour of a tile for example, use `tile.Neighbours[CompassPoint.N]`.  
+
+Note : you probably don't want to work with coordinates directly since the coordinates of each tile is defined by how the shape of the map is built, instead please use the neighbours system.
