@@ -1,7 +1,7 @@
 * [Home](https://github.com/BenHUET/hexamap-documentation/wiki)
 * Basics
     * [Demo](https://github.com/BenHUET/hexamap-documentation/wiki/Demo)
-    * [Model](https://github.com/BenHUET/hexamap-documentation/wiki/Model)
+    * [Model Overview](https://github.com/BenHUET/hexamap-documentation/wiki/Model-Overview)
     * [Unity Settings](https://github.com/BenHUET/hexamap-documentation/wiki/Unity-Settings)
     * [Landform Templates](https://github.com/BenHUET/hexamap-documentation/wiki/Landform-Templates)
 * Extend
