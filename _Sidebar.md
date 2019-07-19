@@ -2,9 +2,15 @@
 * Basics
     * [Demo](https://github.com/BenHUET/hexamap-documentation/wiki/Demo)
     * [Model Overview](https://github.com/BenHUET/hexamap-documentation/wiki/Model-Overview)
+    * [Section](https://github.com/BenHUET/hexamap-documentation/wiki/Section)
+    * [Map](https://github.com/BenHUET/hexamap-documentation/wiki/Map)
+    * [Biome](https://github.com/BenHUET/hexamap-documentation/wiki/Biome)
+    * [Landform](https://github.com/BenHUET/hexamap-documentation/wiki/Landform)
+    * [MetaLandform](https://github.com/BenHUET/hexamap-documentation/wiki/MetaLandform)
+    * [Tile](https://github.com/BenHUET/hexamap-documentation/wiki/Tile)
     * [Unity Settings](https://github.com/BenHUET/hexamap-documentation/wiki/Unity-Settings)
-    * [Landform Templates](https://github.com/BenHUET/hexamap-documentation/wiki/Landform-Templates)
 * Extend
+    * [Landform Templates](https://github.com/BenHUET/hexamap-documentation/wiki/Landform-Templates)
     * [Create a landform](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-new-landform)
     * [Create a template for landforms](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-template-for-landforms)
     * [Create a map shape](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-map-shape)
