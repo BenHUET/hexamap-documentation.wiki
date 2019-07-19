@@ -8,3 +8,4 @@
     * [Create a landform](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-new-landform)
     * [Create a template for landforms](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-template-for-landforms)
     * [Create a map shape](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-map-shape)
+    * [Create a picking method](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-picking-method)
