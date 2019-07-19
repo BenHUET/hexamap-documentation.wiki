@@ -1,4 +1,4 @@
-The section is an abstract class. `Map`, `Biome`, `Landform` and `MetaLandform` derive from this class and give access to common properties :
+`Section` is an abstract class. `Map`, `Biome`, `Landform` and `MetaLandform` derive from this class and give access to common properties :
 * `IReadOnlyList<Tile> Tiles` : all tiles of the section
 * `int Size` : number of tiles in this section
 * `IReadOnlyCollection<Coords> LimitsCoords` : the tiles constituting the inner border of this section
