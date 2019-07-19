@@ -45,7 +45,8 @@ The `<T>` of the base class is the type of the landform you want to connect.
 [LandformDependency(typeof(LandformLake))]
 public class LandformRiver : LandformTemplateConnection<LandformLake>
 {
-    public LandformRiver(Biome biome, IEnumerable<Coords> allocatedCoords) : base(biome, allocatedCoords)
+    public LandformRiver(Biome biome, IEnumerable<Coords> allocatedCoords) 
+        : base(biome, allocatedCoords)
     {
         RandomFunction = () => Map.RandomObject.Next(0, 100);
     }
