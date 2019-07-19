@@ -3,4 +3,4 @@
 * `int Size` : number of tiles in this section
 * `IReadOnlyCollection<Coords> LimitsCoords` : the tiles constituting the inner border of this section
 
-![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/limits-coords.png)
+![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/limits_coords.png)
