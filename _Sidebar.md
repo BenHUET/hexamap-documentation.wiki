@@ -1,13 +1,14 @@
 * [Home](https://github.com/BenHUET/hexamap-documentation/wiki)
 * [Demo](https://github.com/BenHUET/hexamap-documentation/wiki/Demo)
 * Basics
-    * [Model Overview](https://github.com/BenHUET/hexamap-documentation/wiki/Model-Overview)
-    * [Section](https://github.com/BenHUET/hexamap-documentation/wiki/Section)
-    * [Map](https://github.com/BenHUET/hexamap-documentation/wiki/Map)
-    * [Biome](https://github.com/BenHUET/hexamap-documentation/wiki/Biome)
-    * [Landform](https://github.com/BenHUET/hexamap-documentation/wiki/Landform)
-    * [MetaLandform](https://github.com/BenHUET/hexamap-documentation/wiki/MetaLandform)
-    * [Tile](https://github.com/BenHUET/hexamap-documentation/wiki/Tile)
+    * Core
+        * [Model Overview](https://github.com/BenHUET/hexamap-documentation/wiki/Model-Overview)
+        * [Section](https://github.com/BenHUET/hexamap-documentation/wiki/Section)
+        * [Map](https://github.com/BenHUET/hexamap-documentation/wiki/Map)
+        * [Biome](https://github.com/BenHUET/hexamap-documentation/wiki/Biome)
+        * [Landform](https://github.com/BenHUET/hexamap-documentation/wiki/Landform)
+        * [MetaLandform](https://github.com/BenHUET/hexamap-documentation/wiki/MetaLandform)
+        * [Tile](https://github.com/BenHUET/hexamap-documentation/wiki/Tile)
     * [Unity Integration](https://github.com/BenHUET/hexamap-documentation/wiki/Unity-Integration)
 * Extend
     * [Landform Templates](https://github.com/BenHUET/hexamap-documentation/wiki/Landform-Templates)
