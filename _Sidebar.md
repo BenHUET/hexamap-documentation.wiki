@@ -6,3 +6,4 @@
 * Extend
     * [Landform Templates](https://github.com/BenHUET/hexamap-documentation/wiki/Landform-Templates)
     * [Create a landform](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-new-landform)
+    * [Create a template for landforms](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-template-for-landforms)
