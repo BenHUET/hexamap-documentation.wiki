@@ -12,3 +12,11 @@ The tile is the basic unit of Hexamap. A tile is defined by its coordinates (the
 * `public Landform Landform` : the landform which contains the tile  
 
 # Neighbours
+
+The `Neighbours` property is a `IReadOnlyDictionary<CompassPoint, Tile>`. It associates the position of the neighbour (relative to the tile) and the neighbour.  
+
+`CompassPoint` is an enumeration with values : `N, NE, SE, S, SW, NW`.
+
+![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/tile-neighbours.png)  
+
+The image above shows the `Neighbours` of the orange tile. To access the north neighbour of a tile for example, use `tile.Neighbours[CompassPoint.N]`.
