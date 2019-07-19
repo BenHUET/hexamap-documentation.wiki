@@ -1,6 +1,6 @@
 * [Home](https://github.com/BenHUET/hexamap-documentation/wiki)
+* [Demo](https://github.com/BenHUET/hexamap-documentation/wiki/Demo)
 * Basics
-    * [Demo](https://github.com/BenHUET/hexamap-documentation/wiki/Demo)
     * [Model Overview](https://github.com/BenHUET/hexamap-documentation/wiki/Model-Overview)
     * [Section](https://github.com/BenHUET/hexamap-documentation/wiki/Section)
     * [Map](https://github.com/BenHUET/hexamap-documentation/wiki/Map)
