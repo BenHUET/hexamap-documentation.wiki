@@ -8,7 +8,7 @@
     * [Landform](https://github.com/BenHUET/hexamap-documentation/wiki/Landform)
     * [MetaLandform](https://github.com/BenHUET/hexamap-documentation/wiki/MetaLandform)
     * [Tile](https://github.com/BenHUET/hexamap-documentation/wiki/Tile)
-    * [Unity Settings](https://github.com/BenHUET/hexamap-documentation/wiki/Unity-Settings)
+    * [Unity Integration](https://github.com/BenHUET/hexamap-documentation/wiki/Unity-Integration)
 * Extend
     * [Landform Templates](https://github.com/BenHUET/hexamap-documentation/wiki/Landform-Templates)
     * [Create a landform](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-new-landform)
