@@ -13,7 +13,7 @@ The tile is the basic unit of Hexamap. A tile is defined by its coordinates (the
 
 # Neighbours
 
-The `Neighbours` property is a `IReadOnlyDictionary<CompassPoint, Tile>`. It associates the position of the neighbour (relative to the tile) and the neighbour.  
+The `Neighbours` property is a `IReadOnlyDictionary<CompassPoint, Tile>`. It associates the position of the neighbour (relative to the tile) and the neighbour's tile.  
 
 `CompassPoint` is an enumeration with values : `N, NE, SE, S, SW, NW`.
 
