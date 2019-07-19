@@ -12,4 +12,4 @@ The grouping of landforms in metalandforms is done internally/automatically by t
 
 # Properties
 
-* `IReadOnlyList<Landform> Landforms` : the list of the landforms constituting this metalandform
+* `IReadOnlyList<Landform> Landforms` : list of landforms constituting this metalandform
