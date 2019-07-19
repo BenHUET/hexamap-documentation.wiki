@@ -24,6 +24,8 @@ public class LandformRocks : LandformTemplateRandomPoints
 }
 ```  
   
+Note : here we could also define the value of the `MinSize` property in the constructor but there is no point to do it for our example.  
+
 That's it ! Go back to the settings of the map and you will be able to select your new landform.  
 
 ![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/create_landform_rocks.png)  
