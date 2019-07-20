@@ -12,6 +12,7 @@
     * Unity
         * [Settings object](https://github.com/BenHUET/hexamap-documentation/wiki/Settings-Object)
         * [Controllers](https://github.com/BenHUET/hexamap-documentation/wiki/Controllers)
+        * [Picking Methods](https://github.com/BenHUET/hexamap-documentation/wiki/Picking-Methods)
 * Extend
     * [Landform Templates](https://github.com/BenHUET/hexamap-documentation/wiki/Landform-Templates)
     * [Create a landform](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-new-landform)
