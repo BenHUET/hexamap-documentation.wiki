@@ -13,4 +13,4 @@ The package is available on the Unity Asset Store.
 _TODO: Add link when the package is published._  
 
 ## Get Started
-I advise you start by the overview video above then head to the "Basics" section of the wiki. As you will quickly notice, I am not a native English speaker, please bear with me on the mistakes you will find in this wiki.
+I advise you start by the overview video above then head to the "Basics" section of the wiki. As you will quickly notice, I am not a native English speaker, please bear with me on the mistakes you will find in this wiki or videos.
