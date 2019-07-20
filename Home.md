@@ -10,4 +10,7 @@ Overview video (6m15s) : https://www.youtube.com/watch?v=FdU40Vt69Zw
 
 ## Where
 The package is available on the Unity Asset Store.  
-_TODO: Add link when the package is published._
+_TODO: Add link when the package is published._  
+
+## Get Started
+I advise you start by the overview video above then head to the "Basics" section of the wiki. As you will quickly notice, I am not a native English speaker, please bear with me on the mistakes you will find in this wiki.
