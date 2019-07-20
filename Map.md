@@ -6,7 +6,7 @@
 * `int Seed` : seed of the map. A map with the same settings and seed will always be identical
 * `Random RandomObject` : the RNG used for **every** random parts of the asset, sourced by the `Seed`. Please, work with this object if you need randomness in order to not break the seed mechanic
 
-# Utility Method
+# Utility Methods
 
 This class also contains utility methods to simplify working with the asset.  
 
