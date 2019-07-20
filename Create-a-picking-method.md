@@ -20,4 +20,4 @@ public static class PickingMethodLast
 
 `Tile tile` is the model of the tile you are choosing the prefab for. `GameObject[] prefabs` is the list of prefabs you have set in the settings of the landform. 
 
-The return value of the method `Pick` is a `Tuple` where the first object is the picked prefab and the second one is the rotation you want to apply to the prefab. Note that this rotation will be added to whatever value you picked in the "Rotate" field. 
+The return value of the method `Pick` is a `Tuple` where the first object is the prefab to use and the second one is the rotation you want to apply to the prefab. Note that this rotation will be added to whatever value you picked in the "Rotate" field. 
