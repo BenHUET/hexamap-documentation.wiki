@@ -11,6 +11,6 @@ The first prefab of the list will always be picked.
 A random prefab from the list will be picked.
 
 # Connections
-This picking method should only be used with landforms derived from `LandformTemplateConnection` (roads, rivers).  
+This picking method should only be used with landforms derived from `LandformTemplateConnection` (roads, rivers). When using this picking method, you should keep the `Rotate` field to `By 0` since the picking method will handle the rotation.  
 
 ![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/picking_method_connections.png)  
