@@ -76,7 +76,7 @@ protected override IEnumerable<Coords> AllocateWorldLimits()
 }
 ```
 
-The size of the world limits is the value of the property `WorldLimitSize`. Check `MapSquare` for example.  
+The thickness of the world limits is the value of the property `WorldLimitSize`. Check `MapSquare` for example.  
 
 # Limits
 
