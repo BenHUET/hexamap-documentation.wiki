@@ -13,8 +13,8 @@
         * [Settings object](https://github.com/BenHUET/hexamap-documentation/wiki/Settings-Object)
         * [Controllers](https://github.com/BenHUET/hexamap-documentation/wiki/Controllers)
         * [Picking Methods](https://github.com/BenHUET/hexamap-documentation/wiki/Picking-Methods)
+        * [Landform Templates](https://github.com/BenHUET/hexamap-documentation/wiki/Landform-Templates)
 * Extend
-    * [Landform Templates](https://github.com/BenHUET/hexamap-documentation/wiki/Landform-Templates)
     * [Create a landform](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-new-landform)
     * [Create a template for landforms](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-template-for-landforms)
     * [Create a map shape](https://github.com/BenHUET/hexamap-documentation/wiki/Create-a-map-shape)
