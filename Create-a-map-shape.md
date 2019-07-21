@@ -5,9 +5,9 @@ Let's create a circle-shaped map ! The first step is to create a new C# Script c
 Now add the class attribute `[MapShapeName("Circle")]` in order to name the shape. Then, the class should derive from `Map`. Once it is, Visual Studio should point you to create an override method in the class and the constructor.  
 
 ```csharp
-using Hexamap;
 using System;
 using System.Collections.Generic;
+using Hexamap;
 
 [MapShapeName("Circle")]
 public class MapCircle : Map
