@@ -67,5 +67,8 @@ public class LandformFarm : LandformTemplateRound
     {
     }
 }
-```
+```  
 
+Here's the result : 
+
+![](https://github.com/BenHUET/hexamap-documentation/blob/master/images/landform_farms.png)  
