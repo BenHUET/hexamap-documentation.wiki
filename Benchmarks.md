@@ -18,6 +18,8 @@ Results are gathered from standalone application and not from the Editor. Speeds
 
 # Results
 
+For reference, the demo scene you see in the overview video is about 2k5 tiles with roads AND rivers.
+
 ## i7-8650U (Laptop) 
 | Tiles Count 	| Roads 	| Avg. (s)   	|
 |-------------	|-------	|------------	|
