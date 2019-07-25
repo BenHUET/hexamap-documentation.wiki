@@ -1,5 +1,6 @@
 * [Home](https://github.com/BenHUET/hexamap-documentation/wiki)
 * [Demo](https://github.com/BenHUET/hexamap-documentation/wiki/Demo)
+* [Benchmarks](https://github.com/BenHUET/hexamap-documentation/wiki/Benchmarks)
 * Basics
     * Core
         * [Model Overview](https://github.com/BenHUET/hexamap-documentation/wiki/Model-Overview)
