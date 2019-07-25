@@ -20,7 +20,8 @@ Results are gathered from standalone application and not from the Editor. Speeds
 
 For reference, the demo scene you see in the overview video is about 2k5 tiles with roads AND rivers.
 
-## i7-8650U (Laptop) 
+## [i7-8650U @ 1.90Ghz (Laptop)](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-8650U+%40+1.90GHz&id=3070)
+
 | Tiles Count 	| Roads 	| Avg. (s)   	|
 |-------------	|-------	|------------	|
 | 1k          	| no    	| 0.05397146 	|
