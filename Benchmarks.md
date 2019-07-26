@@ -24,9 +24,11 @@ CPU tested :
 * [i7-8650U](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-8650U+%40+1.90GHz&id=3070)
 * [AMD Ryzen 7 1700X](https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+7+1700X&id=2969)
 
+## Average
+
 | Tiles Count 	| Roads 	| i7-8650U (Avg. (s)) 	| AMD Ryzen 7 1700X (Avg. (s)) 	|
 |-------------	|-------	|---------------------	|------------------------------	|
-| 1k          	| no    	| 0.05397146          	| 0.08856088                   	|
+| 1k          	| no    	| 0.05397146          	| 0.048560884                 	|
 | 1k          	| yes   	| 0.10616856          	| 0.08663912                   	|
 | 5k          	| no    	| 0.44633312          	| 0.51510506                   	|
 | 5k          	| yes   	| 0.98927668          	| 1.22008184                   	|
