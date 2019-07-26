@@ -20,6 +20,7 @@ Results are gathered from standalone application and not from the Editor. Speeds
 
 For reference, the demo scene you see in the overview video is about 2k5 tiles with roads AND rivers.
 
+CPU tested :
 * [i7-8650U](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-8650U+%40+1.90GHz&id=3070)
 * [AMD Ryzen 7 1700X](https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+7+1700X&id=2969)
 
