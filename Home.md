@@ -7,6 +7,7 @@ Hexamap is an asset for Unity. It is providing **fast, extensible, procedural** 
   
 Trailer video (36s) : https://www.youtube.com/watch?v=fVbNp0SR9Iw  
 Overview video (5m08s) : https://www.youtube.com/watch?v=dTzmznaFKyg
+WebGL public demo : https://hexamap-demo.s3.eu-west-3.amazonaws.com/index.html (only some features are showcased)
 
 ## Where
 The package is available on the Unity Asset Store.  
