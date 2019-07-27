@@ -18,7 +18,7 @@ Results are gathered from standalone application and not from the Editor. Speeds
 
 # Results
 
-For reference, the demo scene you see in the overview video is about 2k5 tiles with roads AND rivers.
+For reference, the demo scene you see in the overview video is about 2k5 tiles with roads AND rivers. So 15k is already quite huge !
 
 CPU tested :
 * [i7-8650U](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-8650U+%40+1.90GHz&id=3070)
